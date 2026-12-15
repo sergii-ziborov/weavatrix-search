@@ -1,5 +1,7 @@
 # Weavatrix Search
 
+<img src="https://weavatrix.com/assets/weavatrix-mark.png" alt="Weavatrix" width="64" height="64">
+
 [![CI](https://github.com/Weavatrix/weavatrix-search/actions/workflows/ci.yml/badge.svg)](https://github.com/Weavatrix/weavatrix-search/actions/workflows/ci.yml)
 [![crates.io](https://img.shields.io/crates/v/weavatrix-search.svg)](https://crates.io/crates/weavatrix-search)
 [![docs.rs](https://docs.rs/weavatrix-search/badge.svg)](https://docs.rs/weavatrix-search)
